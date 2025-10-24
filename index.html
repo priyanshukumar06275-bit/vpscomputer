@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>मेरे संस्थान — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav container">
+    <div class="brand">मेरा संस्थान</div>
+    <div style="margin-left:auto">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="admin.html">Admin Details</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero card">
+      <h1>स्वागत है — मेरा संस्थान</h1>
+      <p>यह हमारे संस्थान का परिचय पृष्ठ है। हम समाज में सकारात्मक परिवर्तन लाने के लिए काम करते हैं। नीचे हमारे प्रमुख कार्यक्रमों और संपर्क जानकारी का संक्षेप दिया गया है।</p>
+    </section>
+
+    <div class="grid" style="margin-top:18px">
+      <div>
+        <div class="card">
+          <h2>हमारे उद्देश्य</h2>
+          <p>हम शिक्षा, स्वास्थ्य और स्थानीय विकास के क्षेत्र में स्थायी और समावेशी परियोजनाएँ संचालित करते हैं।</p>
+          <ul>
+            <li>स्थानीय स्तर पर शिक्षा संवर्धन</li>
+            <li>सामाजिक स्वास्थ्य शिविर</li>
+            <li>स्वरोज़गार प्रशिक्षण</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h2>हाल की गतिविधियाँ</h2>
+          <p>अक्टूबर 2025 में नि:शुल्क स्वास्थ्य शिविर का आयोजन किया गया। (उदाहरण)</p>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h2>त्वरित संपर्क</h2>
+          <p><strong>फोन:</strong> +91 98XXXXXXXX<br><strong>ईमेल:</strong> info@example.org</p>
+          <a class="btn" href="contact.html">Contact Us</a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="footer">
+      © <span id="yr"></span> मेरा संस्थान — सभी अधिकार सुरक्षित
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
